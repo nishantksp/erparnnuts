@@ -18,7 +18,7 @@ class ClientProductDuplicateResource extends Resource
 
     protected static ?string $navigationIcon = 'heroicon-o-document-duplicate';
     protected static ?string $navigationLabel = 'Price List';
-    protected static ?string $pluralModelLabel = 'Price List';
+    protected static ?string $pluralModelLabel = 'Price List test';
     protected static ?int $navigationSort = 2;
 
     public static function shouldRegisterNavigation(): bool
